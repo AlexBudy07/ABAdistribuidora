@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABAdistribuidora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">⚙️ ABAdistribuidora</div>
+        <nav>
+            <a href="#home">Início</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#carrinho">Carrinho 🛒</a>
+        </nav>
+    </header>
+
+    <section id="home" class="apresentacao">
+        <h1>Bem-vindo à ABAdistribuidora</h1>
+        <p>As melhores peças para celulares e eletrônicos, com qualidade e preço justo.</p>
+    </section>
+
+    <section id="catalogo" class="catalogo">
+        <h2>Catálogo de Peças</h2>
+        <div class="produtos">
+            <div class="produto">
+                <img src="https://via.placeholder.com/200" alt="Peça 1">
+                <h3>Tela de Celular</h3>
+                <p>R$ 250,00</p>
+                <button onclick="adicionarCarrinho('Tela de Celular', 250)">Adicionar</button>
+            </div>
+            <div class="produto">
+                <img src="https://via.placeholder.com/200" alt="Peça 2">
+                <h3>Bateria Original</h3>
+                <p>R$ 120,00</p>
+                <button onclick="adicionarCarrinho('Bateria Original', 120)">Adicionar</button>
+            </div>
+            <div class="produto">
+                <img src="https://via.placeholder.com/200" alt="Peça 3">
+                <h3>Carregador Turbo</h3>
+                <p>R$ 80,00</p>
+                <button onclick="adicionarCarrinho('Carregador Turbo', 80)">Adicionar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="carrinho" class="carrinho">
+        <h2>🛒 Meu Carrinho</h2>
+        <ul id="lista-carrinho"></ul>
+        <p id="total">Total: R$ 0,00</p>
+        <button onclick="finalizarCompra()">Finalizar Compra</button>
+    </section>
+
+    <footer>
+        <p>© 2025 ABAdistribuidora - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
